@@ -1,0 +1,118 @@
+2026-12-16 12:37:02,027 INFO check log_ok
+2026-12-16 12:38:03,709 WARNING extract Müvəqqəti cavab: status=429 Retry-After=2 day=2026-11-03 page=1
+2026-12-16 12:38:07,261 INFO extract Təkrar cəhd edilir: attempt=2 jitter=0.38s day=2026-11-03 page=1
+2026-12-16 12:38:09,291 INFO extract Bronze fayl saxlanıldı: day=2026-11-03 page=1 items=20 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-03\page_1.json
+2026-12-16 12:38:11,332 INFO extract Bronze fayl saxlanıldı: day=2026-11-03 page=2 items=20 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-03\page_2.json
+2026-12-16 12:38:13,408 WARNING extract Müvəqqəti cavab: status=429 Retry-After=2 day=2026-11-03 page=3
+2026-12-16 12:38:17,215 INFO extract Təkrar cəhd edilir: attempt=2 jitter=0.61s day=2026-11-03 page=3
+2026-12-16 12:38:19,277 WARNING extract Müvəqqəti cavab: status=503 Retry-After=None day=2026-11-03 page=3
+2026-12-16 12:38:21,502 INFO extract Təkrar cəhd edilir: attempt=3 jitter=0.22s day=2026-11-03 page=3
+2026-12-16 12:38:23,531 INFO extract Bronze fayl saxlanıldı: day=2026-11-03 page=3 items=20 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-03\page_3.json
+2026-12-16 12:38:25,594 WARNING extract Müvəqqəti cavab: status=503 Retry-After=None day=2026-11-03 page=4
+2026-12-16 12:38:26,852 INFO extract Təkrar cəhd edilir: attempt=2 jitter=0.26s day=2026-11-03 page=4
+2026-12-16 12:38:28,890 WARNING extract Müvəqqəti cavab: status=503 Retry-After=None day=2026-11-03 page=4
+2026-12-16 12:38:31,312 INFO extract Təkrar cəhd edilir: attempt=3 jitter=0.42s day=2026-11-03 page=4
+2026-12-16 12:38:33,384 WARNING extract Müvəqqəti cavab: status=429 Retry-After=2 day=2026-11-03 page=4
+2026-12-16 12:38:39,859 INFO extract Təkrar cəhd edilir: attempt=4 jitter=0.38s day=2026-11-03 page=4
+2026-12-16 12:38:41,917 INFO extract Bronze fayl saxlanıldı: day=2026-11-03 page=4 items=12 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-03\page_4.json
+2026-12-16 12:38:43,997 INFO extract Bronze fayl saxlanıldı: day=2026-11-03 page=5 items=0 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-03\page_5.json
+2026-12-16 12:38:44,000 INFO extract Extract yekunlaşdı: day=2026-11-03 pages=4 total_items=72
+2026-12-16 12:39:33,714 INFO transform Transform yekunlaşdı: day=2026-11-03 in=72 silver=72 dropped=0 gold_rows=3
+2026-12-16 12:40:48,149 INFO transform Transform yekunlaşdı: day=2026-11-03 in=72 silver=72 dropped=0 gold_rows=3
+2026-12-16 12:40:48,151 INFO load Gold yükləmə başladı: run_id=4a55a7c4 days=['2026-11-03'] incoming=3
+2026-12-16 12:40:48,218 INFO load Gold yükləmə tamamlandı: run_id=4a55a7c4 day=2026-11-03 inserted=3 updated=0 unchanged=0 total_rows=3
+2026-12-16 12:40:48,221 INFO load Gold yükləmə başladı: run_id=44eda05c days=['2026-11-03'] incoming=3
+2026-12-16 12:40:48,264 INFO load Gold yükləmə tamamlandı: run_id=44eda05c day=2026-11-03 inserted=0 updated=0 unchanged=3 total_rows=3
+2026-12-16 12:44:52,314 WARNING extract Müvəqqəti cavab: status=429 Retry-After=2 day=2026-11-01 page=1
+2026-12-16 12:44:56,249 INFO extract Təkrar cəhd edilir: attempt=2 jitter=0.46s day=2026-11-01 page=1
+2026-12-16 12:44:58,295 INFO extract Bronze fayl saxlanıldı: day=2026-11-01 page=1 items=20 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-01\page_1.json
+2026-12-16 12:45:00,318 WARNING extract Müvəqqəti cavab: status=503 Retry-After=None day=2026-11-01 page=2
+2026-12-16 12:45:01,714 INFO extract Təkrar cəhd edilir: attempt=2 jitter=0.39s day=2026-11-01 page=2
+2026-12-16 12:45:03,763 WARNING extract Müvəqqəti cavab: status=429 Retry-After=2 day=2026-11-01 page=2
+2026-12-16 12:45:08,063 INFO extract Təkrar cəhd edilir: attempt=3 jitter=0.05s day=2026-11-01 page=2
+2026-12-16 12:45:10,112 WARNING extract Müvəqqəti cavab: status=429 Retry-After=2 day=2026-11-01 page=2
+2026-12-16 12:45:16,910 INFO extract Təkrar cəhd edilir: attempt=4 jitter=0.66s day=2026-11-01 page=2
+2026-12-16 12:45:18,934 INFO extract Bronze fayl saxlanıldı: day=2026-11-01 page=2 items=20 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-01\page_2.json
+2026-12-16 12:45:20,977 WARNING extract Müvəqqəti cavab: status=503 Retry-After=None day=2026-11-01 page=3
+2026-12-16 12:45:22,641 INFO extract Təkrar cəhd edilir: attempt=2 jitter=0.66s day=2026-11-01 page=3
+2026-12-16 12:45:24,675 INFO extract Bronze fayl saxlanıldı: day=2026-11-01 page=3 items=20 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-01\page_3.json
+2026-12-16 12:45:26,709 INFO extract Bronze fayl saxlanıldı: day=2026-11-01 page=4 items=12 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-01\page_4.json
+2026-12-16 12:45:28,730 INFO extract Bronze fayl saxlanıldı: day=2026-11-01 page=5 items=0 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-01\page_5.json
+2026-12-16 12:45:28,733 INFO extract Extract yekunlaşdı: day=2026-11-01 pages=4 total_items=72
+2026-12-16 12:46:20,431 INFO extract Bronze fayl saxlanıldı: day=2026-11-01 page=1 items=20 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-01\page_1.json
+2026-12-16 12:46:22,491 INFO extract Bronze fayl saxlanıldı: day=2026-11-01 page=2 items=20 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-01\page_2.json
+2026-12-16 12:46:24,537 INFO extract Bronze fayl saxlanıldı: day=2026-11-01 page=3 items=20 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-01\page_3.json
+2026-12-16 12:46:26,573 INFO extract Bronze fayl saxlanıldı: day=2026-11-01 page=4 items=12 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-01\page_4.json
+2026-12-16 12:46:28,610 INFO extract Bronze fayl saxlanıldı: day=2026-11-01 page=5 items=0 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-01\page_5.json
+2026-12-16 12:46:28,611 INFO extract Extract yekunlaşdı: day=2026-11-01 pages=4 total_items=72
+2026-12-16 12:46:28,647 INFO transform Transform yekunlaşdı: day=2026-11-01 in=72 silver=72 dropped=0 gold_rows=3
+2026-12-16 12:46:28,649 INFO load Gold yükləmə başladı: run_id=b9b33b8e days=['2026-11-01'] incoming=3
+2026-12-16 12:46:28,716 INFO load Gold yükləmə tamamlandı: run_id=b9b33b8e day=2026-11-01 inserted=3 updated=0 unchanged=0 total_rows=6
+2026-12-16 12:46:30,767 INFO extract Bronze fayl saxlanıldı: day=2026-11-02 page=1 items=20 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-02\page_1.json
+2026-12-16 12:46:32,840 INFO extract Bronze fayl saxlanıldı: day=2026-11-02 page=2 items=20 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-02\page_2.json
+2026-12-16 12:46:34,875 INFO extract Bronze fayl saxlanıldı: day=2026-11-02 page=3 items=20 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-02\page_3.json
+2026-12-16 12:46:36,920 INFO extract Bronze fayl saxlanıldı: day=2026-11-02 page=4 items=12 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-02\page_4.json
+2026-12-16 12:46:38,954 INFO extract Bronze fayl saxlanıldı: day=2026-11-02 page=5 items=0 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-02\page_5.json
+2026-12-16 12:46:38,954 INFO extract Extract yekunlaşdı: day=2026-11-02 pages=4 total_items=72
+2026-12-16 12:46:38,966 INFO transform Transform yekunlaşdı: day=2026-11-02 in=72 silver=72 dropped=0 gold_rows=3
+2026-12-16 12:46:38,969 INFO load Gold yükləmə başladı: run_id=dbb04f46 days=['2026-11-02'] incoming=3
+2026-12-16 12:46:39,037 INFO load Gold yükləmə tamamlandı: run_id=dbb04f46 day=2026-11-02 inserted=3 updated=0 unchanged=0 total_rows=9
+2026-12-16 12:46:41,085 WARNING extract Müvəqqəti cavab: status=503 Retry-After=None day=2026-11-03 page=1
+2026-12-16 12:46:42,426 INFO extract Təkrar cəhd edilir: attempt=2 jitter=0.34s day=2026-11-03 page=1
+2026-12-16 12:46:44,467 INFO extract Bronze fayl saxlanıldı: day=2026-11-03 page=1 items=20 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-03\page_1.json
+2026-12-16 12:46:46,525 INFO extract Bronze fayl saxlanıldı: day=2026-11-03 page=2 items=20 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-03\page_2.json
+2026-12-16 12:46:48,598 INFO extract Bronze fayl saxlanıldı: day=2026-11-03 page=3 items=20 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-03\page_3.json
+2026-12-16 12:46:50,624 INFO extract Bronze fayl saxlanıldı: day=2026-11-03 page=4 items=12 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-03\page_4.json
+2026-12-16 12:46:52,686 INFO extract Bronze fayl saxlanıldı: day=2026-11-03 page=5 items=0 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-03\page_5.json
+2026-12-16 12:46:52,687 INFO extract Extract yekunlaşdı: day=2026-11-03 pages=4 total_items=72
+2026-12-16 12:46:52,724 INFO transform Transform yekunlaşdı: day=2026-11-03 in=72 silver=72 dropped=0 gold_rows=3
+2026-12-16 12:46:52,729 INFO load Gold yükləmə başladı: run_id=a1c9b7f3 days=['2026-11-03'] incoming=3
+2026-12-16 12:46:52,806 INFO load Gold yükləmə tamamlandı: run_id=a1c9b7f3 day=2026-11-03 inserted=0 updated=0 unchanged=3 total_rows=9
+2026-12-16 12:46:54,848 WARNING extract Müvəqqəti cavab: status=429 Retry-After=2 day=2026-11-04 page=1
+2026-12-16 12:46:58,515 INFO extract Təkrar cəhd edilir: attempt=2 jitter=0.51s day=2026-11-04 page=1
+2026-12-16 12:47:00,590 INFO extract Bronze fayl saxlanıldı: day=2026-11-04 page=1 items=20 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-04\page_1.json
+2026-12-16 12:47:02,650 INFO extract Bronze fayl saxlanıldı: day=2026-11-04 page=2 items=20 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-04\page_2.json
+2026-12-16 12:47:04,699 WARNING extract Müvəqqəti cavab: status=429 Retry-After=2 day=2026-11-04 page=3
+2026-12-16 12:47:08,487 INFO extract Təkrar cəhd edilir: attempt=2 jitter=0.63s day=2026-11-04 page=3
+2026-12-16 12:47:10,533 INFO extract Bronze fayl saxlanıldı: day=2026-11-04 page=3 items=20 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-04\page_3.json
+2026-12-16 12:47:12,560 WARNING extract Müvəqqəti cavab: status=503 Retry-After=None day=2026-11-04 page=4
+2026-12-16 12:47:14,194 INFO extract Təkrar cəhd edilir: attempt=2 jitter=0.63s day=2026-11-04 page=4
+2026-12-16 12:47:16,247 INFO extract Bronze fayl saxlanıldı: day=2026-11-04 page=4 items=12 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-04\page_4.json
+2026-12-16 12:47:18,272 WARNING extract Müvəqqəti cavab: status=503 Retry-After=None day=2026-11-04 page=5
+2026-12-16 12:47:19,370 INFO extract Təkrar cəhd edilir: attempt=2 jitter=0.10s day=2026-11-04 page=5
+2026-12-16 12:47:21,399 INFO extract Bronze fayl saxlanıldı: day=2026-11-04 page=5 items=0 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-04\page_5.json
+2026-12-16 12:47:21,400 INFO extract Extract yekunlaşdı: day=2026-11-04 pages=4 total_items=72
+2026-12-16 12:47:21,427 INFO transform Transform yekunlaşdı: day=2026-11-04 in=72 silver=72 dropped=0 gold_rows=3
+2026-12-16 12:47:21,429 INFO load Gold yükləmə başladı: run_id=5e50a71d days=['2026-11-04'] incoming=3
+2026-12-16 12:47:21,477 INFO load Gold yükləmə tamamlandı: run_id=5e50a71d day=2026-11-04 inserted=3 updated=0 unchanged=0 total_rows=12
+2026-12-16 12:47:23,520 INFO extract Bronze fayl saxlanıldı: day=2026-11-05 page=1 items=20 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-05\page_1.json
+2026-12-16 12:47:25,575 WARNING extract Müvəqqəti cavab: status=429 Retry-After=2 day=2026-11-05 page=2
+2026-12-16 12:47:29,096 INFO extract Təkrar cəhd edilir: attempt=2 jitter=0.30s day=2026-11-05 page=2
+2026-12-16 12:47:31,145 INFO extract Bronze fayl saxlanıldı: day=2026-11-05 page=2 items=20 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-05\page_2.json
+2026-12-16 12:47:33,186 INFO extract Bronze fayl saxlanıldı: day=2026-11-05 page=3 items=20 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-05\page_3.json
+2026-12-16 12:47:35,220 INFO extract Bronze fayl saxlanıldı: day=2026-11-05 page=4 items=12 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-05\page_4.json
+2026-12-16 12:47:37,242 INFO extract Bronze fayl saxlanıldı: day=2026-11-05 page=5 items=0 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-05\page_5.json
+2026-12-16 12:47:37,243 INFO extract Extract yekunlaşdı: day=2026-11-05 pages=4 total_items=72
+2026-12-16 12:47:37,265 INFO transform Transform yekunlaşdı: day=2026-11-05 in=72 silver=72 dropped=0 gold_rows=3
+2026-12-16 12:47:37,268 INFO load Gold yükləmə başladı: run_id=53befff5 days=['2026-11-05'] incoming=3
+2026-12-16 12:47:37,314 INFO load Gold yükləmə tamamlandı: run_id=53befff5 day=2026-11-05 inserted=3 updated=0 unchanged=0 total_rows=15
+2026-12-16 12:47:39,358 INFO extract Bronze fayl saxlanıldı: day=2026-11-06 page=1 items=20 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-06\page_1.json
+2026-12-16 12:47:41,394 INFO extract Bronze fayl saxlanıldı: day=2026-11-06 page=2 items=20 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-06\page_2.json
+2026-12-16 12:47:43,448 INFO extract Bronze fayl saxlanıldı: day=2026-11-06 page=3 items=20 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-06\page_3.json
+2026-12-16 12:47:45,506 INFO extract Bronze fayl saxlanıldı: day=2026-11-06 page=4 items=12 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-06\page_4.json
+2026-12-16 12:47:47,541 INFO extract Bronze fayl saxlanıldı: day=2026-11-06 page=5 items=0 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-06\page_5.json
+2026-12-16 12:47:47,541 INFO extract Extract yekunlaşdı: day=2026-11-06 pages=4 total_items=72
+2026-12-16 12:47:47,563 INFO transform Transform yekunlaşdı: day=2026-11-06 in=72 silver=72 dropped=0 gold_rows=3
+2026-12-16 12:47:47,565 INFO load Gold yükləmə başladı: run_id=be9273a8 days=['2026-11-06'] incoming=3
+2026-12-16 12:47:47,610 INFO load Gold yükləmə tamamlandı: run_id=be9273a8 day=2026-11-06 inserted=3 updated=0 unchanged=0 total_rows=18
+2026-12-16 12:47:49,657 INFO extract Bronze fayl saxlanıldı: day=2026-11-07 page=1 items=20 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-07\page_1.json
+2026-12-16 12:47:51,691 INFO extract Bronze fayl saxlanıldı: day=2026-11-07 page=2 items=20 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-07\page_2.json
+2026-12-16 12:47:53,745 INFO extract Bronze fayl saxlanıldı: day=2026-11-07 page=3 items=20 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-07\page_3.json
+2026-12-16 12:47:55,781 INFO extract Bronze fayl saxlanıldı: day=2026-11-07 page=4 items=12 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-07\page_4.json
+2026-12-16 12:47:57,850 WARNING extract Müvəqqəti cavab: status=503 Retry-After=None day=2026-11-07 page=5
+2026-12-16 12:47:59,225 INFO extract Təkrar cəhd edilir: attempt=2 jitter=0.37s day=2026-11-07 page=5
+2026-12-16 12:48:01,276 INFO extract Bronze fayl saxlanıldı: day=2026-11-07 page=5 items=0 path=C:\Users\HUAWEI\OneDrive\Desktop\de-w4-M2026201228\data\bronze\2026-11-07\page_5.json
+2026-12-16 12:48:01,277 INFO extract Extract yekunlaşdı: day=2026-11-07 pages=4 total_items=72
+2026-12-16 12:48:01,302 INFO transform Transform yekunlaşdı: day=2026-11-07 in=72 silver=72 dropped=0 gold_rows=3
+2026-12-16 12:48:01,304 INFO load Gold yükləmə başladı: run_id=ac1e9cf6 days=['2026-11-07'] incoming=3
+2026-12-16 12:48:01,351 INFO load Gold yükləmə tamamlandı: run_id=ac1e9cf6 day=2026-11-07 inserted=3 updated=0 unchanged=0 total_rows=21

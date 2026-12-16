@@ -9,3 +9,4 @@ data/silver/
 *.sqlite
 *.db
 logs/*.log
+!logs/pipeline.log
