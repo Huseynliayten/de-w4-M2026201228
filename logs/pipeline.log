@@ -466,3 +466,8 @@
 2026-12-16 15:30:21,406 INFO transform Transform yekunlaşdı: day=2026-11-07 in=72 silver=72 dropped=0 gold_rows=3
 2026-12-16 15:30:21,409 INFO load Gold yükləmə başladı: run_id=3789daf3 days=['2026-11-07'] incoming=3
 2026-12-16 15:30:21,483 INFO load Gold yükləmə tamamlandı: run_id=3789daf3 day=2026-11-07 inserted=0 updated=0 unchanged=3 total_rows=21
+2026-12-16 16:07:39,915 INFO transform Transform yekunlaşdı: day=2026-11-03 in=72 silver=72 dropped=0 gold_rows=3
+2026-12-16 16:07:39,918 INFO load Gold yükləmə başladı: run_id=6fe1b345 days=['2026-11-03'] incoming=3
+2026-12-16 16:07:40,016 INFO load Gold yükləmə tamamlandı: run_id=6fe1b345 day=2026-11-03 inserted=0 updated=0 unchanged=3 total_rows=21
+2026-12-16 16:07:40,019 INFO load Gold yükləmə başladı: run_id=c3266017 days=['2026-11-03'] incoming=3
+2026-12-16 16:07:40,086 INFO load Gold yükləmə tamamlandı: run_id=c3266017 day=2026-11-03 inserted=0 updated=0 unchanged=3 total_rows=21
