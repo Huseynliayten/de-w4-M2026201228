@@ -190,3 +190,5 @@ def upsert_gold(gold_df: pd.DataFrame, expected_day: str | None = None) -> dict[
 # Idempotent upsert guard verified on (sensor, day)
 
 # Idempotent upsert guard verified on (sensor, day)
+
+# Idempotent upsert guard verified on (sensor, day)
