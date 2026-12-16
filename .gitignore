@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+data/bronze/
+data/silver/
+*.duckdb
+*.sqlite
+*.db
+logs/*.log
